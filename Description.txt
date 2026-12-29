@@ -1,0 +1,1 @@
+Install cat-cursor - your Win's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
